@@ -47,7 +47,7 @@ function Experience() {
             id: 2,
             logo: jackPortfolioLogo,
             company: 'Freelance',
-            siteUrl: 'https://jackgiancotti.com',
+            siteUrl: 'https://lucasaurelio.com/jack-giancotti',
             title: 'Freelance Frontend Developer',
             subtitle: 'Summer 2025',
             text: 'Designed and developed a responsive portfolio website for a videographer client by translating Figma designs into a React application deployed on Vercel. Focused on visual hierarchy, usability, and polished interactions, including an interactive sidebar for navigation across video and photography projects.',
