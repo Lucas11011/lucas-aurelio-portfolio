@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/jack-giancotti",
+      "destination": "https://jack-giancotti-portfolio.vercel.app/"
+    },
+    {
+      "source": "/jack-giancotti/:path*",
+      "destination": "https://jack-giancotti-portfolio.vercel.app/:path*"
+    }
+  ]
+}
